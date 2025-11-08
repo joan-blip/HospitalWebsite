@@ -55,7 +55,7 @@ background-color:darkcyan;
 color: white;
 padding: 10px}
 
-/*Start of About page style*//*
+/*Start of About page style*/
 
 main{background-color: white;
 padding: 20px;
@@ -123,7 +123,7 @@ input[type="submit"]{
  border: none;
 }
 
-/*table styles*//*
+/*table styles*/
 .section-table{
 width: 700px;
 margin: 20px;
@@ -144,7 +144,7 @@ background-color: #a5c2ac;
 padding: 3px;
 }
 
-*//*styling the gallery*//*
+*//*styling the gallery*/
 .gallery-container {
     display: flex;
     flex-wrap: wrap;
@@ -167,11 +167,11 @@ font-family: Arial;
 text-align: center;
 }
 
-*//*
+*/
   .gallery-container img {
     width: 200px;
     height: 400;
-    border-radius: 10px;*//*
+    border-radius: 10px;*/
 
 
 
@@ -200,14 +200,14 @@ height:60px;}
 }
 
 .card {
-  flex: 0 1 300px; /* width = 300px but flexible */
+  flex: 0 1 300px;
   position: relative;
 }
 
 /* Media query for tablets and phones */
 @media (max-width: 768px) {
   .card {
-    flex: 0 1 100%;   /* make cards take full width */
+    flex: 0 1 100%;
     margin-bottom: 15px;
   }
 }
